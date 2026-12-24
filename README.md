@@ -51,3 +51,29 @@ Hands-on AI-assisted implementation should be embedded throughout these modules 
 | 11 | Snowflake and Fabric competitive positioning | Competitive battlecards |
 | 12 | Executive communication and engagement leadership | Complete customer proposal |
 
+
+## Repository map
+
+- [00-strategy](./docs/00-strategy/)
+- [01-learning-roadmap](./docs/01-learning-roadmap/)
+- [02-competency-framework](./docs/02-competency-framework/)
+- [03-platform-architecture](./docs/03-platform-architecture/)
+- [04-reference-architectures](./docs/04-reference-architectures/)
+- [05-cloud-security-governance](./docs/05-cloud-security-governance/)
+- [06-spark-delta-performance](./docs/06-spark-delta-performance/)
+- [07-finops-tco](./docs/07-finops-tco/)
+- [08-data-modernization-migration](./docs/08-data-modernization-migration/)
+- [09-enterprise-ai](./docs/09-enterprise-ai/)
+- [10-customer-discovery](./docs/10-customer-discovery/)
+- [11-rfp-rfi-rfq](./docs/11-rfp-rfi-rfq/)
+- [12-demonstrations](./docs/12-demonstrations/)
+- [13-proof-of-value](./docs/13-proof-of-value/)
+- [14-competitive-intelligence](./docs/14-competitive-intelligence/)
+- [15-ai-expert-prompts](./docs/15-ai-expert-prompts/)
+- [16-context-engineering](./docs/16-context-engineering/)
+- [17-architecture-decision-records](./docs/17-architecture-decision-records/)
+- [18-validation-red-team](./docs/18-validation-red-team/)
+- [19-customer-simulations](./docs/19-customer-simulations/)
+- [20-executive-communication](./docs/20-executive-communication/)
+- [21-capstone](./docs/21-capstone/)
+- [22-knowledge-gap-register](./docs/22-knowledge-gap-register/)
